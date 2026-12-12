@@ -265,7 +265,7 @@ chmod 640 "${WP_DIR}/wp-config.php"
 
 ---
 ```
-
+![Pagina funcionando](image/wordpress_portada.png)
 ### 3.4. Configuración de certificado y HTTPS (`provision/https.sh`)
 
 Este script genera mediante OpenSSL un certificado autofirmado X.509 con extensión **SAN** (*Subject Alternative Name*) válido para `DNS:localhost` e `IP:127.0.0.1`, configura la redirección permanente desde HTTP (`8080`) hacia HTTPS (`8443`), habilita el protocolo **HTTP/2** en Nginx y actualiza las direcciones de WordPress para evitar advertencias de contenido mixto.
