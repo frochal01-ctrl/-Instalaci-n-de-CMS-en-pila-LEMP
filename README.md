@@ -35,6 +35,12 @@ En este proyecto se lleva a cabo el despliegue completamente automatizado y desa
 3. Ejecutar `vagrant up` para iniciar la máquina y ejecutar secuencialmente los scripts de aprovisionamiento.
 4. Acceder desde el navegador a `http://localhost:8080` (redirigirá automáticamente a `https://localhost:8443`).
 
+### Screencast 
+
+En el siguiente vídeo se muestra la verificación completa del entorno desplegado siguiendo el orden exigido (estado de la VM, servicios LEMP, redirección HTTPS, certificado SAN, protocolo HTTP/2, roles de usuario, medidas de hardening, comparativa WPScan y subida de medios superiores a 2 MB):
+
+https://github.com/user-attachments/assets/a62262b9-7360-4bc7-93b8-baf9c3d2593a
+
 ---
 
 ## 3. Explicación paso a paso de cada script y configuración
